@@ -1,22 +1,34 @@
-# Project_Template_ComputerScience2
+ID-Based Attendance Monitoring System
 
-# 📊 Data Insights Dashboard Project
+A Python console application that records students' daily attendance using their unique ID numbers. It marks students as Present or Late when they log in, marks everyone who didn't log in as Absent, saves all records to a JSON file, and shows an attendance summary for each student.
 
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+Problem
+Taking attendance by hand is slow and records can get lost. This program lets students log themselves in with an ID, keeps the records saved between runs, and gives teachers a quick summary of absences and attendance rates.
 
-## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
+Features
+- Log attendance by entering a student ID (invalid IDs are rejected)
+- Prevents logging in twice on the same day
+- Marks a student as Late if they log in after 8:00 AM, otherwise Present
+- Marks students who did not log in as Absent
+- View all saved attendance records
+- Summary showing each student's number of absences and attendance rate
+- Records are saved in `attendance.json` so they are still there after closing the program
 
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+Data Stored (attendance.json)
+| Field | Description |
+|---|---|
+| id | Student ID number |
+| date | Date of attendance (YYYY-MM-DD) |
+| status | Present, Late, or Absent |
 
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
-
+ Menu
+1. Log attendance
+2. View records
+3. Mark absentees
+4. Summary
+0. Exit
+Group Members
+- UM Athena Aquino 
+- Vincel Gheadric Gamisera 
+- Ylhynne Harp Mendez 
+- Lemuel Hari Plana
